@@ -13,17 +13,17 @@
 
 One short peak can cost you more than a long production hour.
 
-On many HT industrial bills, demand charges are driven by your highest recorded peak in the billing cycle — often a brief evening or startup spike. Under Maharashtra’s Time-of-Day structure, evening hours also carry a surcharge on energy charges, while banked daytime solar is largely usable only within solar hours. So the expensive part of the day is frequently when your rooftop plant is offline.
+On many HT industrial bills, demand charges follow your highest recorded peak in the billing cycle — often a brief evening or startup spike. Maharashtra’s Time-of-Day tariffs also add an evening surcharge on energy charges, while banked daytime solar is largely usable only within solar hours. The costly window is frequently when rooftop generation is offline.
 
 That is where Battery Energy Storage Systems (BESS) earn their keep.
 
-In plain terms: solar generates during the day; batteries store a portion of that energy (or grid power at cheaper intervals) and discharge when your plant hits a peak or when evening tariffs rise. You are not “buying batteries for the future.” You are buying control over peaks, diesel runtime, and ToD exposure.
+In plain terms: solar generates by day; batteries store a portion and discharge into peaks or higher-tariff evening load. You are not buying batteries for a distant future — you are buying control over peaks, diesel runtime, and ToD exposure.
 
-India’s planner outlook underlines the shift. The Central Electricity Authority’s National Electricity Plan projects roughly 35 GWh of BESS need by 2026–27 — and far more by the early 2030s — as solar and wind scale. Policy is also pushing storage co-location with new solar capacity so power is more dispatchable, not only cheaper at noon.
+India’s Central Electricity Authority projects roughly 35 GWh of BESS need by 2026–27 as solar and wind scale. Policy is also pushing storage co-location with new solar so power is more dispatchable, not only cheaper at noon.
 
-For factory owners and CFOs in Maharashtra, the practical question is simple: if solar already cuts daytime units, what still inflates your bill after 5 PM — and can a right-sized battery soften it?
+If solar already cuts your daytime units, what still inflates the bill when peaks hit — and can a right-sized battery soften it?
 
-Want a clear answer for your load profile? Request a free feasibility study for solar + storage from WinSun Green. Comment “BESS” or message us — we’ll map peaks, ToD windows, and a practical sizing range for your site.
+Request a free feasibility study for solar + storage from WinSun Green. Comment “BESS” or message us — we’ll map peaks, ToD windows, and a practical sizing range.
 
 ### Suggested image
 - Split visual: left = daytime rooftop solar on an industrial shed; right = evening factory floor / compressor room with a subtle battery-container silhouette and a simple peak-curve graphic (kVA spike flattened).
@@ -43,15 +43,15 @@ Want a clear answer for your load profile? Request a free feasibility study for 
 
 Diesel is still the “plan B” many plants quietly budget for every month.
 
-When a feeder dips, a compressor bank starts together, or the evening shift stretches past solar hours, gensets and peak grid draw show up as reliability — and as cost. Rooftop solar helps during the day. It does not, by itself, solve brief peaks or after-sunset demand.
+When a feeder dips, a compressor bank starts together, or the evening shift stretches past solar hours, gensets and peak grid draw feel like reliability — until the cost shows up. Rooftop solar helps by day. It does not, alone, solve brief peaks or after-sunset demand.
 
-WinSun Green designs solar and Battery Energy Storage as one system for commercial and industrial sites in and around Pune and Maharashtra.
+WinSun Green designs solar and Battery Energy Storage as one system for C&I sites in and around Pune and Maharashtra.
 
-We start with your load profile and tariff reality — not a catalogue battery size. Then we size rooftop solar for self-consumption, and where it makes sense, add storage to soften peaks, reduce unnecessary diesel hours, and improve evening resilience. For larger or multi-meter sites, we also keep Group Net Metering, Open Access, and storage-ready pathways on the table so today’s design does not box you in tomorrow.
+We start with your load profile and tariff reality — not a catalogue battery size. Then we size rooftop solar for self-consumption and, where it fits, add storage to soften peaks and cut unnecessary diesel hours. For multi-meter or growth sites, we keep Group Net Metering, Open Access, and storage-ready pathways open so today’s design does not box you in tomorrow.
 
-No hype numbers. No one-size battery. Just a clear options view for your plant.
+No hype numbers. No one-size battery. Just a clear options view.
 
-Ready for a free solar assessment with BESS sizing options? Message WinSun Green or comment “ASSESS” — our team will review your recent bills and load pattern and share a practical next step.
+Message WinSun Green or comment “ASSESS” for a free solar assessment with BESS sizing options — we will review recent bills and load pattern, then share a practical next step.
 
 ### Suggested image
 - Clean industrial hero: WinSun-branded conceptual layout — rooftop panels + containerised BESS beside a factory, dusk lighting to signal evening load.
