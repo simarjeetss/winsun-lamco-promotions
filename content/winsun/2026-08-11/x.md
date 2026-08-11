@@ -36,7 +36,7 @@ If your solar spreadsheet ignores Grid Support Charges, your payback date is fic
 
 WinSun Green (Pune) redesigns C&I solar for today’s Maharashtra rules: load-first sizing, GSC/ToD/surplus clarity, plus GNM / Open Access / storage-ready options when the roof isn’t enough.
 
-Free solar assessment → reply **ASSESS**
+Free solar assessment → reply **CHECK**
 
 #SolarWithWinSun #WinSunGreen #Manufacturing #MSEDCL #CleanEnergy
 
@@ -48,6 +48,6 @@ Ignoring GSC? Your solar payback is fiction.
 
 WinSun Green sizes Maharashtra C&I plants for self-consumption under live GSC + ₹2.82 surplus rules — and maps GNM/OA if the roof isn’t enough.
 
-Reply ASSESS | Pune
+Reply CHECK | Pune
 
 #SolarWithWinSun #WinSunGreen #MSEDCL

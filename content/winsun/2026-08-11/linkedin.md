@@ -49,7 +49,7 @@ No invented project metrics — just a policy-aligned design you can take to fin
 
 **Strong CTA:** Book a **free solar assessment**. We will review your sanctioned load, tariff category, and whether GSC is already on your bill — then outline the right rooftop (and beyond-rooftop) path.
 
-Comment **ASSESS**, DM us, or reach WinSun Green in Pune.
+Comment **CHECK**, DM us, or reach WinSun Green in Pune.
 
 ### Suggested Image
 - Side-by-side: “Old spreadsheet” (roof kW only) vs “Policy-ready model” (load + GSC + ToD + surplus)

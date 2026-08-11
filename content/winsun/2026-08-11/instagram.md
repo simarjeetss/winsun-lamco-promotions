@@ -62,7 +62,7 @@ That playbook is outdated in Maharashtra.
 No inflated project claims — just a policy-aligned design.
 
 Book a **free solar assessment**.  
-Comment **ASSESS** or DM WinSun Green.
+Comment **CHECK** or DM WinSun Green.
 
 .
 .

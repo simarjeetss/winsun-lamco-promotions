@@ -40,7 +40,7 @@ We still meet Maharashtra manufacturers sizing solar the old way: fill the roof,
 
 We do not invent project metrics. We give you a policy-aligned design finance and operations can review together.
 
-Ready for a **free solar assessment**? Comment **ASSESS**, message us, or call WinSun Green in Pune.
+Ready for a **free solar assessment**? Comment **CHECK**, message us, or call WinSun Green in Pune.
 
 #SolarWithWinSun #WinSunGreen #Manufacturing #IndustrialGrowth #CleanEnergy #SolarPower #EnergyManagement #MSEDCL
 

@@ -38,7 +38,7 @@
 - Did **not** reuse NM+OA stacking as the hook (used Tue 4 Aug).
 - Did **not** reuse ALMM wait-myth or GEOA portal-stall angles.
 - ₹2.82 appears as supporting policy context under a **new GSC-first** lead (GSC was only soft context on Fri 7 Aug, not a deep-dive).
-- CTAs rotated: **customized savings report (GSC)** + **free solar assessment (ASSESS)** — ASSESS last used Thu 6 Aug with BESS framing; reframed here around GSC/policy.
+- CTAs rotated: **customized savings report (GSC)** + **free solar assessment (CHECK)** — avoided reusing ASSESS/CLEAN/PLAN keyword codes from recent days.
 
 ---
 
