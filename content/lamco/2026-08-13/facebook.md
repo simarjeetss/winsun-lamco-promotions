@@ -8,11 +8,11 @@
 
 **Grid codes are getting stricter for solar and wind. Your step-up transformer still has to carry the inverter day.**
 
-India’s renewable build-out accelerated again in FY 2025–26, with record solar additions and a strong wind year — while interconnection and transmission remain the practical bottleneck for how much clean power reaches buyers. For developers and EPCs, CEA’s draft Technical Standards for Connectivity to the Grid Regulations, 2026 (stakeholder comments into early September) tighten expectations for inverter-based plants connecting at 33 kV and above: ride-through during voltage disturbances, fast reactive support, and clearer power-quality limits.
+India’s renewable build-out accelerated again in FY 2025–26, with record solar additions and a strong wind year — while interconnection still decides how much clean power reaches buyers. CEA’s draft Technical Standards for Connectivity to the Grid Regulations, 2026 (comments into early September) tighten expectations for inverter-based plants at 33 kV and above: ride-through, fast reactive support, and clearer power-quality limits.
 
-In simple terms, the solar or wind transformer is the bridge between inverter output and utility voltage. Harmonics, thermal margin, and LV/HV matching sit on that same path. Construction standards for RE plants also call out inverter-duty transformers with defined voltage classes — not a recycled industrial distribution-transformer line item.
+Harmonics, thermal margin, and LV/HV matching sit on the same path as the step-up transformer. RE construction standards also call out inverter-duty transformers with defined voltage classes — not a recycled industrial DT line item.
 
-When that check is skipped, plants inherit hotter windings, nuisance trips, and last-minute BoQ changes right when COD pressure is highest.
+When that check is skipped, plants inherit hotter windings, nuisance trips, and last-minute BoQ changes under COD pressure.
 
 Before you freeze the next solar, wind, or hybrid electrical package: have you named *inverter / renewable duty* — or only kVA and kV?
 

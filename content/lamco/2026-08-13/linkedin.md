@@ -10,15 +10,15 @@
 
 **Grid codes are getting stricter for solar and wind. Your step-up transformer still has to carry the inverter day.**
 
-India’s renewable build-out is no longer a future slide. FY 2025–26 saw record non-fossil capacity addition — led by solar and a strong wind year — while transmission and interconnection remain the bottleneck that decides how much clean power actually reaches the grid. Closer to buyers, CEA has issued draft Technical Standards for Connectivity to the Grid Regulations, 2026 (comments open into early September), aimed at entities connecting at 33 kV and above — including inverter-based solar, wind, and storage.
+India’s renewable build-out is no longer a future slide. FY 2025–26 saw record non-fossil additions — led by solar and a strong wind year — while interconnection still decides how much clean power reaches the grid. CEA’s draft Technical Standards for Connectivity to the Grid Regulations, 2026 (comments into early September) target entities at 33 kV and above, including inverter-based solar, wind, and storage.
 
 In plain language:
 
-- Inverter-based plants must stay connected through voltage disturbances (ride-through) and support reactive current quickly  
-- Power quality limits (harmonics, unbalance, DC injection) sit on the same interconnection path as your step-up transformer  
-- Construction standards for RE plants also call out inverter-duty transformers with defined LV/HV voltage classes — not a recycled industrial DT line item  
+- Inverter-based plants must ride through voltage disturbances and support reactive current quickly  
+- Power quality limits (harmonics, unbalance, DC injection) sit on the same path as your step-up transformer  
+- RE construction standards call out inverter-duty transformers with defined LV/HV classes — not a recycled industrial DT line item  
 
-A solar or wind transformer is the bridge between inverter output and the utility voltage. If harmonics, thermal margin, and voltage matching are treated as “figure it out later,” plants inherit hotter windings, nuisance trips, and last-minute BoQ changes when connectivity reviewers ask harder questions.
+If harmonics, thermal margin, and voltage matching are left for later, plants inherit hotter windings, nuisance trips, and last-minute BoQ changes when connectivity reviewers ask harder questions.
 
 Business impact: modules and turbines may be ready while COD waits on an under-specified evacuation package.
 
